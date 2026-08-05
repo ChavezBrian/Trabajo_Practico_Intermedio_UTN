@@ -16,10 +16,23 @@
     font-family: var(--ff-primary);
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .navbar {
     display: flex;
     flex-direction: row;
     height: 72px;
+    padding: 16px 40px;
     max-height: 72px;
     width: 100%;
     position: fixed;
@@ -36,9 +49,14 @@
 }
 
 .logo-hostinger {
+    border: none;
+    background-color: white;
     display: flex;
     align-items: center;
-    padding-left: 40px;
+}
+
+.logo-hostinger:hover {
+    cursor: pointer;
 }
 
 .navigation-menu {
@@ -47,7 +65,7 @@
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    padding: 16px 40px 16px 24px;
+    padding-left: 24px;
 }
 
 .navigation-menu-right {
@@ -58,9 +76,15 @@
     font-weight: 500;
 }
 
-.navigation-menu-right-mobile {
+.hostinger-logo-mobile-btn {
     height: 32px;
     width: 32px;
+    background-color: white;
+    border: none;
+}
+
+.hostinger-logo-mobile-btn:hover {
+    cursor: pointer;
 }
 
 .arrow-down {
@@ -289,7 +313,7 @@
 
 }
 
-.border-radius-50p {
+.author-avatar-img {
     border-radius: 50%;
 }
 
@@ -429,6 +453,7 @@
 @media screen and (max-width: 1199px) {
     .navigation-submenu {
         max-width: 960px;
+        max-height: 64px;
     }
 
     .submenu-link {
@@ -473,16 +498,20 @@
 }
 
 @media screen and (max-width: 1140px) {
+    .navbar {
+        padding: 16px 20px;
+    }
+
+    .navigation-menu {
+        padding: 0;
+    }
+    
     .logo-hostinger {
         visibility: hidden;
     }
 
     .search-icon {
         margin-left: 840px;
-    }
-
-    .navigation-menu {
-        padding-right: 24px;
     }
 
 }
@@ -492,7 +521,7 @@
         display: none;
     }
 
-    .navigation-menu-right-mobile {
+    .hostinger-logo-mobile-btn {
         display: none;
     }
 
@@ -520,10 +549,6 @@
 @media screen and (max-width: 1024px) {
     .navbar {
         height: 58px;
-    }
-
-    .navigation-menu {
-        padding: 0 20px;
     }
 
     .navigation-submenu-box {

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Hostinger Blog</title>
     <link rel="stylesheet" href="./styles.css">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
@@ -13,7 +13,7 @@
     <header>
         <nav class="navbar">
             <div class="logo-hostinger-container">
-                <a class="logo-hostinger" href="">
+                <button class="logo-hostinger" type="button">
                     <svg fill="none" height="30" viewBox="0 0 147 30" width="147" xmlns="http://www.w3.org/2000/svg">
                         <g fill="black">
                             <path clip-rule="evenodd"
@@ -44,26 +44,26 @@
                                 fill-rule="evenodd"></path>
                         </g>
                     </svg>
-                </a>
+                </button>
             </div>
             <div class="navigation-menu">
-                <div class="navigation-menu-right-mobile">
-                    <a href="">
+                
+                    <button class="hostinger-logo-mobile-btn" type="button">
                         <svg class="hostinger-logo-mobile" xmlns="http://www.w3.org/2000/svg" fill="none"
                             viewBox="0 0 24 24">
                             <path fill="black" fill-rule="evenodd"
                                 d="M3.75 11.387V2.36l4.556 2.43v4.066l6.032.003 4.63 2.528zm11.821-3.275V2.36l4.679 2.37v6.101zm0 11.033v-4.032l-6.078-.004c.006.027-4.707-2.568-4.707-2.568l15.464.073v9.027zm-11.821 0v-5.898L8.306 15.9v5.614z"
                                 clip-rule="evenodd" />
                         </svg>
-                    </a>
-                </div>
+                    </button>
+                
                 <div class="navigation-menu-right">
                     <a class="navigation-link" href="">Pricing</a>
                     <a class="navigation-link" href="">Products <i class="bi bi-chevron-down arrow-down"></i></a>
                     <a class="navigation-link" href="">Resources <i class="bi bi-chevron-down arrow-down"></i></a>
                 </div>
                 <div class="navigation-menu-left">
-                    <button class="ai-btn">
+                    <button class="ai-btn" type="button">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
                             fill="currentColor">
 
@@ -76,7 +76,7 @@
                         <path fill="currentColor"
                             d="M3.875 4.875a1 1 0 0 1 1-1h14.25a1 1 0 0 1 0 2H4.875a1 1 0 0 1-1-1M3.875 12a1 1 0 0 1 1-1h14.25a1 1 0 0 1 0 2H4.875a1 1 0 0 1-1-1M4.875 18.125a1 1 0 1 0 0 2h14.25a1 1 0 1 0 0-2z" />
                     </svg>
-                    <button class="lan-btn">
+                    <button class="lan-btn" type="button">
                         <svg class="lan-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16"
                             height="16">
 
@@ -125,98 +125,110 @@
             </div>
         </div>
     </header>
-    <article class="article-container">
-        <div class="article-div-container">
-            <div class="photo-article-container">
-                <a class="photo-article-a" href="">
-                    <img class="photo-article" src="./images/foto-article01.avif" alt="photo article01">
-                </a>
-            </div>
-            <div class="article-container-text">
-                <span class="article-span-text">FEATURED STORY</span>
-                <h3 class="article-title">
-                    <a class="article-title-text" href="">Girl on a Zebra: How Oliver and Carae built a travel blog with
-                        156K monthly readers</a>
-                </h3>
-                <p class="article-paragraph-text">Oliver and Carae had no shortage of business ideas. Over the years,
-                    the
-                    travel-loving couple experimented with everything from an eco-friendly swimsuit brand to plans for
-                    opening …</p>
-                <div class="author-container">
-                    <div class="author-avatar">
-                        <img class="border-radius-50p" src="./images/foto-carnet.avif" alt="photo carnet">
-                    </div>
-                    <div class="author-container-text">
-                        <span class="author-name">Larassatti D.</span>
-                        <span class="date-text">Jul 24, 2026</span>
+    <main>
+        <h1 class="sr-only">Hostinger Blog</h1>
+        <article class="article-container">
+            <div class="article-div-container">
+                <div class="photo-article-container">
+                    <a class="photo-article-a" href="">
+                        <img class="photo-article" src="./images/foto-article01.avif" alt="photo article01">
+                    </a>
+                </div>
+                <div class="article-container-text">
+                    <span class="article-span-text">FEATURED STORY</span>
+                    <h2 class="article-title">
+                        <a class="article-title-text" href="">Girl on a Zebra: How Oliver and Carae built a travel blog
+                            with
+                            156K monthly readers</a>
+                    </h2>
+                    <p class="article-paragraph-text">Oliver and Carae had no shortage of business ideas. Over the
+                        years,
+                        the
+                        travel-loving couple experimented with everything from an eco-friendly swimsuit brand to plans
+                        for
+                        opening …</p>
+                    <div class="author-container">
+                        <div class="author-avatar">
+                            <img class="author-avatar-img" src="./images/foto-carnet.avif" alt="photo carnet">
+                        </div>
+                        <div class="author-container-text">
+                            <span class="author-name">Larassatti D.</span>
+                            <span class="date-text">Jul 24, 2026</span>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-    </article>
-    <section class="section-container">
-        <div class="clients-container">
-            <h2 class="clients-title">Clients</h2>
-            <p class="clients-subtitle">Discover the stories of real-life heroes that took their dreams and ideas online
-                with Hostinger.</p>
-            <div class="clients-cards">
-                <div class="client-card">
-                    <div class="photo-client-container">
-                        <a href="">
-                            <img class="photo-client" src="./images/clients-photo01.avif" alt="client-photo-1">
-                        </a>
+        </article>
+        <section class="section-container">
+            <div class="clients-container">
+                <h2 class="clients-title">Clients</h2>
+                <p class="clients-subtitle">Discover the stories of real-life heroes that took their dreams and ideas
+                    online
+                    with Hostinger.</p>
+                <div class="clients-cards">
+                    <div class="client-card">
+                        <div class="photo-client-container">
+                            <a href="">
+                                <img class="photo-client" src="./images/clients-photo01.avif" alt="client-photo-1">
+                            </a>
+                        </div>
+                        <p class="client-subtext">04 Aug • <a class="client-subtext-a" href="">CLIENT STORIES</a> • <a
+                                class="client-subtext-a" href="">CUSTOMER SPOTLIGHT</a> • 4min</p>
+                        <h3>
+                            <a class="client-subtitle-a" href="">Parlons French: Opening doors to French learners around
+                                the
+                                world</a>
+                        </h3>
+                        <p class="client-text">
+                            While searching online for a trumpet teacher for her son, Estelle Materne kept running into
+                            the
+                            same problem: every platform expected payment before she knew if the teacher was th…
+                        </p>
                     </div>
-                    <p class="client-subtext">04 Aug • <a class="client-subtext-a" href="">CLIENT STORIES</a> • <a
-                            class="client-subtext-a" href="">CUSTOMER SPOTLIGHT</a> • 4min</p>
-                    <h3>
-                        <a class="client-subtitle-a" href="">Parlons French: Opening doors to French learners around the
-                            world</a>
-                    </h3>
-                    <p class="client-text">
-                        While searching online for a trumpet teacher for her son, Estelle Materne kept running into the
-                        same problem: every platform expected payment before she knew if the teacher was th…
-                    </p>
-                </div>
-                <div class="client-card">
-                    <div class="photo-client-container">
-                        <a href="">
-                            <img class="photo-client" src="./images/clients-photo02.avif" alt="client-photo-2">
-                        </a>
+                    <div class="client-card">
+                        <div class="photo-client-container">
+                            <a href="">
+                                <img class="photo-client" src="./images/clients-photo02.avif" alt="client-photo-2">
+                            </a>
+                        </div>
+                        <p class="client-subtext">24 Jul • <a class="client-subtext-a" href="">CLIENT STORIES</a> • <a
+                                class="client-subtext-a" href="">CUSTOMER SPOTLIGHT</a> • 4min</p>
+                        <h3>
+                            <a class="client-subtitle-a" href="">OliveAura: From a home cook's pantry staple to a
+                                growing
+                                olive oil brand</a>
+                        </h3>
+                        <p class="client-text">
+                            Prem Pithwa spends his days on aerospace and automotive engineering. Off the clock, he's
+                            working
+                            on his passion project: delivering high-quality extra virgin olive oil through Oli…
+                        </p>
                     </div>
-                    <p class="client-subtext">24 Jul • <a class="client-subtext-a" href="">CLIENT STORIES</a> • <a
-                            class="client-subtext-a" href="">CUSTOMER SPOTLIGHT</a> • 4min</p>
-                    <h3>
-                        <a class="client-subtitle-a" href="">OliveAura: From a home cook's pantry staple to a growing
-                            olive oil brand</a>
-                    </h3>
-                    <p class="client-text">
-                        Prem Pithwa spends his days on aerospace and automotive engineering. Off the clock, he's working
-                        on his passion project: delivering high-quality extra virgin olive oil through Oli…
-                    </p>
-                </div>
-                <div class="client-card">
-                    <div class="photo-client-container">
-                        <a href="">
-                            <img class="photo-client" src="./images/clients-photo03.avif" alt="client-photo-3">
-                        </a>
+                    <div class="client-card">
+                        <div class="photo-client-container">
+                            <a href="">
+                                <img class="photo-client" src="./images/clients-photo03.avif" alt="client-photo-3">
+                            </a>
+                        </div>
+                        <p class="client-subtext">19 Jul • <a class="client-subtext-a" href="">CLIENT STORIES</a> • <a
+                                class="client-subtext-a" href="">CUSTOMER SPOTLIGHT</a> • 5min</p>
+                        <h3>
+                            <a class="client-subtitle-a" href="">Girl on a Zebra: How Oliver and Carae built a travel
+                                blog
+                                with 156K monthly
+                                readers</a>
+                        </h3>
+                        <p class="client-text">
+                            Oliver and Carae had no shortage of business ideas. Over the years, the travel-loving couple
+                            experimented with everything from an eco-friendly swimsuit brand to plans for opening …
+                        </p>
                     </div>
-                    <p class="client-subtext">19 Jul • <a class="client-subtext-a" href="">CLIENT STORIES</a> • <a
-                            class="client-subtext-a" href="">CUSTOMER SPOTLIGHT</a> • 5min</p>
-                    <h3>
-                        <a class="client-subtitle-a" href="">Girl on a Zebra: How Oliver and Carae built a travel blog
-                            with 156K monthly
-                            readers</a>
-                    </h3>
-                    <p class="client-text">
-                        Oliver and Carae had no shortage of business ideas. Over the years, the travel-loving couple
-                        experimented with everything from an eco-friendly swimsuit brand to plans for opening …
-                    </p>
                 </div>
+                <a class="a-view-all" href="">View all</a>
             </div>
-            <a class="a-view-all" href="">View all</a>
-        </div>
-    </section>
+        </section>
+    </main>
 </body>
 
 </html>
